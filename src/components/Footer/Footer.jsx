@@ -4,10 +4,10 @@ import { FaFacebookF, FaInstagram, FaTwitter } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="w-full bg-white border-t px-6 py-4">
-      <div className="container mx-auto flex flex-col md:flex-row md:justify-between gap-8">
+    <footer className="w-full bg-white border-t px-6 py-4 mb-10">
+      <div className="container mx-auto flex flex-col md:flex-row md:justify-between gap-10">
         {/* Brand & Description */}
-        <div className="md:col-span-2 w-[429px] h-[125px]">
+        <div className="md:col-span-2 w-[350px] h-[125px]">
           <h2 className="text-2xl font-bold text-gray-800">
             Healthy<span className="text-blue-500">Carely</span>
           </h2>
