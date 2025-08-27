@@ -10,8 +10,13 @@ const Header = () => {
       <div className="container mx-auto flex items-center justify-between">
         {/* Logo */}
         <div className="text-2xl font-semibold text-gray-800">
-          <span className="text-black">Healthy</span>
-          <span className="text-blue-500">Carely</span>
+          <Link
+            to="/"
+            className="flex items-center hover:opacity-80 transition"
+          >
+            <span className="text-black">Healthy</span>
+            <span className="text-blue-500">Carely</span>
+          </Link>
         </div>
 
         {/* Desktop Navbar */}
@@ -19,14 +24,14 @@ const Header = () => {
           <Link to="/" className="hover:text-blue-500 transition">
             Home
           </Link>
+          <Link to="/about" className="hover:text-blue-500 transition">
+            About
+          </Link>
           <Link to="/doctor" className="hover:text-blue-500 transition">
-            Doctor
+            Doctors
           </Link>
-          <Link to="/services" className="hover:text-blue-500 transition">
-            Services
-          </Link>
-          <Link to="/review" className="hover:text-blue-500 transition">
-            Review
+          <Link to="/departments" className="hover:text-blue-500 transition">
+            Departments
           </Link>
           <Link to="/contact" className="hover:text-blue-500 transition">
             Contact
@@ -59,25 +64,49 @@ const Header = () => {
       {isOpen && (
         <div className="md:hidden bg-white shadow-lg mt-2">
           <nav className="flex flex-col items-center gap-4 py-4 text-gray-700 font-medium">
-            <Link to="/" onClick={() => setIsOpen(false)} className="hover:text-blue-500">
+            <Link
+              to="/"
+              onClick={() => setIsOpen(false)}
+              className="hover:text-blue-500"
+            >
               Home
             </Link>
-            <Link to="/doctor" onClick={() => setIsOpen(false)} className="hover:text-blue-500">
-              Doctor
+            <Link
+              to="/about"
+              onClick={() => setIsOpen(false)}
+              className="hover:text-blue-500"
+            >
+              About
             </Link>
-            <Link to="/services" onClick={() => setIsOpen(false)} className="hover:text-blue-500">
-              Services
+            <Link
+              to="/doctor"
+              onClick={() => setIsOpen(false)}
+              className="hover:text-blue-500"
+            >
+              Doctors
             </Link>
-            <Link to="/review" onClick={() => setIsOpen(false)} className="hover:text-blue-500">
-              Review
+            <Link
+              to="/departments"
+              onClick={() => setIsOpen(false)}
+              className="hover:text-blue-500"
+            >
+              Departments
             </Link>
-            <Link to="/contact" onClick={() => setIsOpen(false)} className="hover:text-blue-500">
+            <Link
+              to="/contact"
+              onClick={() => setIsOpen(false)}
+              className="hover:text-blue-500"
+            >
               Contact
             </Link>
 
             {/* Mobile Buttons */}
             <div className="flex flex-col items-center gap-3 mt-4">
-              <Link to="/login" onClick={() => setIsOpen(false)} className="text-gray-700 hover:text-blue-500">
+              <Link
+                to="/login"
+                onClick={() => setIsOpen(false)}
+                className="text-gray-700 hover:text-blue-500"
+              >
                 Sign In
               </Link>
               <Link

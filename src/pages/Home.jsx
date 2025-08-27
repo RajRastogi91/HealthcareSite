@@ -58,7 +58,7 @@ const Home = () => {
                 <button className="mt-2 text-sm px-3 py-1 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
                   Make Schedule
                 </button>
-              </div>
+              </div> 
             </div>
           </div>
         </div>{" "}

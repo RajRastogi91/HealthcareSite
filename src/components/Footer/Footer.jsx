@@ -52,7 +52,7 @@ const Footer = () => {
                 <Link to="/about">About</Link>
               </li>
               <li>
-                <Link to="/services">Services</Link>
+                <Link to="/departments">Departments</Link>
               </li>
             </ul>
           </div>
@@ -77,7 +77,7 @@ const Footer = () => {
           {/* Social Media */}
           <div>
             <h3 className="font-semibold text-lg text-gray-900 mb-3">
-              Explore
+              Social Media
             </h3>
             <ul className="space-y-2 text-sm text-gray-600">
               <li>
