@@ -1,13 +1,13 @@
 import React from "react";
-import Cardiology from "../assets/Cardiology.jpg"
-import Ophthalmology from "../assets/Opthalmology.jpg"
-import Pulmonary from "../assets/Pulmonary.jpg"
-import Dental from "../assets/Dental.jpg"
-import Diagnosis from "../assets/Diagnosis.jpg"
-import Disabled from "../assets/Disabled.jpg"
-import Traumatology from "../assets/Traumatology.jpg"
-import Pediatrics from "../assets/Pediatrics.jpg"
-import Laboratory from "../assets/Laboratory.jpg"
+import Cardiology from "../assets/Cardiology.jpg";
+import Ophthalmology from "../assets/Opthalmology.jpg";
+import Pulmonary from "../assets/Pulmonary.jpg";
+import Dental from "../assets/Dental.jpg";
+import Diagnosis from "../assets/Diagnosis.jpg";
+import Disabled from "../assets/Disabled.jpg";
+import Traumatology from "../assets/Traumatology.jpg";
+import Pediatrics from "../assets/Pediatrics.jpg";
+import Laboratory from "../assets/Laboratory.jpg";
 export default function Departments() {
   const desc =
     "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.";
@@ -85,7 +85,7 @@ export default function Departments() {
                   <img
                     src={d.img}
                     alt={d.alt}
-                    loading="lazy"
+                    // loading="lazy"
                     className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                   />
                 </div>
